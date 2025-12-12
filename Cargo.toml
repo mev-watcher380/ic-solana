@@ -41,7 +41,7 @@ ic-metrics-encoder = "1"
 ic-stable-structures = "0.6"
 ic-types = "0.7"
 ic-utils = "0.39"
-pocket-ic = "6.0"
+pocket-ic = "9.0"
 
 # other dependencies
 base64 = "0.22"
