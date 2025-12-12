@@ -38,7 +38,7 @@ ic-crypto-ed25519 = { git = "https://github.com/dfinity/ic", package = "ic-crypt
 ic-management-canister-types = { git = "https://github.com/dfinity/ic", package = "ic-management-canister-types" }
 ic-test-utilities-load-wasm = { git = "https://github.com/dfinity/ic", rev = "release-2024-09-26_01-31-base" }
 ic-metrics-encoder = "1"
-ic-stable-structures = "0.6"
+ic-stable-structures = "0.7"
 ic-types = "0.7"
 ic-utils = "0.39"
 pocket-ic = "6.0"
